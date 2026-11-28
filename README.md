@@ -92,9 +92,7 @@ The public portfolio workbooks use synthetic or template data so they can demons
 
 The **TCR Car Collection & Race Tracker is different**: it was developed from real collection and historical race-test data supplied for the project. Where historical information was missing or inconsistent, the original values were preserved and issues were flagged rather than replacement data being invented.
 
-=======
 > Regulatory, legislative and standards references are included for demonstration purposes and should be independently verified against current authoritative sources and project-specific requirements before practical use.
-=======
 
 Copyright © 2026 Sarah Ravenhill. All rights reserved.
 This repository is provided for portfolio and demonstration purposes only. No permission is granted to copy, modify, redistribute, resell or incorporate the files, templates, workbook structure or documentation into another product or service without prior written permission.
