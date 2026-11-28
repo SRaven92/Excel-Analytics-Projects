@@ -94,7 +94,7 @@ The **TCR Car Collection & Race Tracker is different**: it was developed from re
 
 =======
 > Regulatory, legislative and standards references are included for demonstration purposes and should be independently verified against current authoritative sources and project-specific requirements before practical use.
+=======
 
 Copyright © 2026 Sarah Ravenhill. All rights reserved.
 This repository is provided for portfolio and demonstration purposes only. No permission is granted to copy, modify, redistribute, resell or incorporate the files, templates, workbook structure or documentation into another product or service without prior written permission.
->>>>>>> 4bf2941fd11f7ddfbacdeb5caad6ce8d521b3b62
