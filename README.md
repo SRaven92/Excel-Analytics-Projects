@@ -11,44 +11,35 @@ These projects demonstrate how I use **Excel, Power Query, formulas, PivotTables
 #### Construction Compliance & Governance Tracker
 
 A multi-project governance and reporting system covering 70 synthetic projects, bringing together programme progress, CDM, Building Control, risk, statutory requirements and project actions.  
-**Focus:** Portfolio reporting · Power Query · Schedule variance · KPIs · Compliance tracking
 
 #### Building Regulations & CDM Compliance Dashboard
 
 A structured compliance system combining detailed Building Regulations, CDM and selected fire-safety requirements with dashboard-level reporting.  
-**Focus:** XLOOKUP · Linked datasets · Compliance status · Progress reporting · Dashboards
 
 #### Construction Risk Analysis & RACI Dashboard
 
 A linked risk-management system combining 5 × 5 risk scoring, initial and residual risk analysis, RAG reporting and dynamic RACI responsibility mapping.  
-**Focus:** LET · FILTER · SWITCH · Risk analysis · RACI · Dashboard reporting
 
 #### Multi-Project Building Control Dashboard
 
 A portfolio Building Control system consolidating checklists, project contacts, issue registers and progress reporting across 10 synthetic projects.  
-**Focus:** Multi-project consolidation · PivotTables · Issue tracking · Portfolio dashboards
 
 #### Building Control Evidence & Action Tracker
 
 A detailed register for managing Building Control evidence requirements, responsibilities, outstanding actions and review status.  
-**Focus:** Structured tables · Action tracking · Responsibility management · Evidence control
 
 #### Design Document & Drawing Register
 
 A multidisciplinary register for managing drawings, specifications and technical documents, including revisions, status, standards references and design-review information.  
-**Focus:** Document control · Design coordination · Conditional formatting · Standards-reference tracking
 
 #### 💷 Family Finance Tracker
 
 An Excel budgeting and cash-flow tool designed around the awkward reality that household income does not always arrive neatly once a month. The template handles different pay cycles, optional Child Benefit, Universal Credit and DLA, weekend and bank-holiday adjustments, zero-based budgeting and checks whether each part of the month is actually covered.  
-**Focus:** Named ranges · LET · INDEX/MATCH · SUMPRODUCT · Date logic · Cash-flow forecasting · Data validation · Dashboard design
 
 #### 🏎️ TCR Car Collection & Race Tracker
 
 A real-world Excel system created to organise a vintage TCR car collection and its historical race-testing data.  
 Originally built for my dad, the project developed into a structured system for managing **250+ cars**, assigning permanent unique IDs, consolidating historical records and tracking performance across inside and outside racing lanes.  
-The workbook includes automated fastest, slowest and average lap calculations, combined performance rankings, validation controls and data-quality checks. Historical inconsistencies are flagged for review rather than silently corrected, preserving the original data for traceability.  
-**Focus:** Data modelling · XLOOKUP · Structured tables · Data validation · Automated calculations · Data quality · Ranking · Traceability
 
 ### 🛠️ Technical Skills
 
