@@ -1,7 +1,9 @@
 ## 📊 Excel Analytics Projects
 
 A collection of Excel tools I've developed around **construction compliance, project governance, risk management, Building Regulations, technical information management and real-world data organisation**.  
-I enjoy taking complicated information, figuring out what people actually need from it, and turning it into something structured, useful and easier to manage.  
+
+I enjoy taking complicated information, figuring out what people actually need from it, and turning it into something structured, useful and easier to manage.
+
 These projects demonstrate how I use **Excel, Power Query, formulas, PivotTables, dashboards, data validation and conditional formatting** to build practical reporting and information-management systems.
 
 ### 🏗️ Projects
@@ -78,6 +80,7 @@ Across these projects I use:
 A lot of my work starts with some variation of:  
 **"There has to be a better way of managing this."**  
 I like finding the gaps in an existing process, structuring the information properly and building something that reduces repeated admin or makes complicated information easier to understand.  
+
 Sometimes that's a dashboard. Sometimes it's a tracker. Sometimes it's a system for managing 250+ tiny racing cars for my dad.  
 And sometimes it becomes a 70-project workbook because apparently I don't know when to leave Excel alone.
 
@@ -89,8 +92,6 @@ The public portfolio workbooks use synthetic or template data so they can demons
 
 The **TCR Car Collection & Race Tracker is different**: it was developed from real collection and historical race-test data supplied for the project. Where historical information was missing or inconsistent, the original values were preserved and issues were flagged rather than replacement data being invented.
 
-<<<<<<< HEAD
-Regulatory, legislative, financial and benefits information is included for demonstration purposes and should be independently checked against current authoritative sources and the user's circumstances before practical use.
 =======
 > Regulatory, legislative and standards references are included for demonstration purposes and should be independently verified against current authoritative sources and project-specific requirements before practical use.
 
